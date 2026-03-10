@@ -1,0 +1,43 @@
+# DATA FILES
+data/
+*.csv
+*.parquet
+*.xlsx
+*.json
+
+# PYTHON SCRIPTS
+scripts/
+
+# AWS CREDENTIALS
+.env
+*.env
+credentials
+config
+*.pem
+*.key
+*password*
+*secret*
+*credential*
+*access_key*
+
+# POWER BI
+*.pbix
+*.pbit
+
+# PYTHON CACHE
+__pycache__/
+*.pyc
+*.pyo
+.Python
+
+# SPYDER
+.spyproject/
+.spyderproject.cfg
+*.spydata
+
+# JUPYTER
+.ipynb_checkpoints/
+
+# WINDOWS
+Thumbs.db
+desktop.ini
