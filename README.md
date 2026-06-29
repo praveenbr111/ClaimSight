@@ -7,10 +7,10 @@ Work in progress. Full documentation added on completion.
 - [x] Phase 3 — S3 Data Lake (Bronze-Silver architecture)
 - [x] Phase 4 — AWS Glue ETL (CSV to Parquet, 10 tables catalogued)
 - [x] Phase 5 — Athena SQL Views (6 fraud detection views complete)
-- [ ] Phase 6 — Lambda + CloudWatch Automation
+- [x] Phase 6 — Lambda + CloudWatch Automation (pipeline fully automated)
 - [ ] Phase 7 — ML Model (Logistic Regression)
 - [ ] Phase 8 — Power BI Dashboard
 
 ## Tools
 Python | AWS S3 | AWS Glue | AWS Athena | AWS Lambda | 
-AWS CloudWatch | Power BI | SQL | Scikit-learn
+AWS CloudWatch | AWS EventBridge | Power BI | SQL | Scikit-learn
